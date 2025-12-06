@@ -1,0 +1,7 @@
+# dependencies
+/node_modules
+
+/scripts
+
+#env files
+.env
